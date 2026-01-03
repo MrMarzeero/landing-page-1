@@ -1,0 +1,26 @@
+html,
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+}
+
+/* fundo global */
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* bg-gradient-to-br from-cyan-100 via-blue-50 to-emerald-200 */
+  background: linear-gradient(
+    to bottom right,
+    #cffafe,   /* cyan-100 */
+    #eff6ff,   /* blue-50 */
+    #d1fae5    /* emerald-200 */
+  );
+}
+
+#app {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
